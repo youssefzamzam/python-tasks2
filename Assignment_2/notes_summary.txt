@@ -1,0 +1,2 @@
+number of lines : 6
+number of words : 35
